@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0](https://github.com/prebid/salesagent/compare/v1.6.0...v1.7.0) (2026-03-26)
+
+
+### Features
+
+* introduce BDD behavioral test suite (delivery metrics, creative formats) ([#1146](https://github.com/prebid/salesagent/issues/1146)) ([7f0d45a](https://github.com/prebid/salesagent/commit/7f0d45a4e7eb5beeb02657c66e69d5365e3e5a31))
+
+
+### Bug Fixes
+
+* add missing AdCP spec fields to UpdateMediaBuyRequest and correct e2e assertions ([#1152](https://github.com/prebid/salesagent/issues/1152)) ([e9a7a67](https://github.com/prebid/salesagent/commit/e9a7a674ba7b224f7c3f1ff24098cf320cdd586f))
+* apply SSRF protection to signals agent URL ingestion (F-04) ([c18ac11](https://github.com/prebid/salesagent/commit/c18ac111b09f8078a69d3df7ea0805a189d1c94f))
+* enforce update budget guardrails and preserve currency in media … ([#1140](https://github.com/prebid/salesagent/issues/1140)) ([1e1aa6d](https://github.com/prebid/salesagent/commit/1e1aa6d03bcdfdc07baabc4c5c0656d0d3d8cfd7))
+* harden login redirect validation and test-auth gate (F-06, F-02) ([#1141](https://github.com/prebid/salesagent/issues/1141)) ([cd56496](https://github.com/prebid/salesagent/commit/cd56496bb594c96a9c5082fc3544fe3d0850780b))
+* require authenticated principal for task management tools ([#1139](https://github.com/prebid/salesagent/issues/1139)) ([ff1006d](https://github.com/prebid/salesagent/commit/ff1006ddc9f967b7bf745a390465198b40ed29a2))
+* resolve CI failures on PR [#1143](https://github.com/prebid/salesagent/issues/1143) ([5c5f34f](https://github.com/prebid/salesagent/commit/5c5f34f0f93e473817ac7e936e00dc851b985ff1))
+
+
+### Documentation
+
+* add architecture patterns reference for contributors ([#1145](https://github.com/prebid/salesagent/issues/1145)) ([2d61ea1](https://github.com/prebid/salesagent/commit/2d61ea1133b24eb66f0e8ae8bb319827cf7c2c4e))
+
 ## [1.6.0](https://github.com/prebid/salesagent/compare/v1.5.0...v1.6.0) (2026-03-19)
 
 
